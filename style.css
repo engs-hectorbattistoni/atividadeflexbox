@@ -1,0 +1,41 @@
+body{
+    margin:0;
+    font-family: 'Poppins', sans-serif;
+    background:#f4f4f4;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    min-height:100vh;
+    gap:40px;
+}
+
+h1{
+    text-align:center;
+}
+
+.container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+}
+
+.box{
+    width:120px;
+    height:120px;
+    border-radius:8px;
+}
+
+
+.c1{background:#ff6b6b;}
+.c2{background:#4ecdc4;}
+.c3{background:#ffe66d;}
+.c4{background:#5f27cd;}
+.c5{background:#1dd1a1;}
+.c6{background:#ff9f43;}
+.c7{background:#54a0ff;}
+.c8{background:#ee5253;}
+.c9{background:#10ac84;}
